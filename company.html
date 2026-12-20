@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SequenceSky · Company</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17181a;--line:rgba(23,24,26,.09);--font:Geist,-apple-system,"Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+body{font:15px/1.55 var(--font);color:var(--ink);background:#fcfdff;min-height:100vh;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden}
+.bg i{position:absolute;border-radius:50%}
+.bg i:nth-child(1){width:46vmax;height:46vmax;left:-12vmax;top:-12vmax;background:radial-gradient(circle,rgba(127,214,255,.8),transparent 68%)}
+.bg i:nth-child(2){width:40vmax;height:40vmax;right:-10vmax;top:8vmax;background:radial-gradient(circle,rgba(255,163,143,.75),transparent 68%)}
+.bg i:nth-child(3){width:34vmax;height:34vmax;left:20vmax;bottom:-14vmax;background:radial-gradient(circle,rgba(185,243,168,.8),transparent 68%)}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+.top{display:flex;align-items:center;gap:8px;padding-top:18px}
+.brand{font-weight:600;font-size:18px;margin-right:auto}
+.chip{font-size:12px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.6);border:1px solid var(--line);color:var(--ink);text-decoration:none}
+h1{font-weight:300;font-size:clamp(32px,6vw,56px);letter-spacing:-.04em;line-height:1.08;margin:56px 0 16px;max-width:16em}
+.sub{max-width:36em;color:#4b5563;font-size:clamp(15px,2.4vw,18px);margin-bottom:34px}
+.glass{background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.95);border-radius:28px;box-shadow:0 1px 0 #fff inset,0 30px 60px -30px rgba(40,90,130,.35)}
+@media(min-width:700px){.glass{backdrop-filter:blur(10px) saturate(1.8)}}
+.trio div{padding:22px 24px}.trio div+div{border-top:1px solid var(--line)}
+.trio b{display:block;margin-bottom:4px;font-weight:600}.trio span{color:#4b5563;font-size:14px}
+@media(min-width:800px){.trio{display:grid;grid-template-columns:repeat(3,1fr)}.trio div+div{border-top:0;border-left:1px solid var(--line)}}
+h2{font-weight:300;font-size:clamp(24px,4vw,34px);letter-spacing:-.03em;margin:44px 0 14px}
+.prod{padding:24px;display:flex;flex-direction:column;gap:6px;align-items:flex-start;margin-bottom:80px}
+.prod span{color:#4b5563}
+.btn{margin-top:10px;display:inline-block;border-radius:99px;padding:11px 22px;font-weight:500;background:var(--ink);color:#fff;text-decoration:none}
+</style></head>
+<body>
+<div class="bg"><i></i><i></i><i></i></div>
+<header class="wrap top"><b class="brand">SequenceSky</b><a class="chip" href="index.html">Meet Sky, our agent</a></header>
+<main class="wrap">
+  <h1>We build AI agents and automation that take work off your plate.</h1>
+  <p class="sub">SequenceSky is an AI and automation company. We design, build and run agents that handle repetitive work across the tools your team already uses.</p>
+  <div class="trio glass">
+    <div><b>AI agents</b><span>Agents that understand a goal, use your tools and finish the job.</span></div>
+    <div><b>Automation</b><span>Reliable workflows that run in the background without supervision.</span></div>
+    <div><b>Built around you</b><span>We shape each agent to your business, with you approving what matters.</span></div>
+  </div>
+  <h2>Our products</h2>
+  <div class="glass prod"><b>Sky</b><span>An AI agent you can hand any task and watch work live, with approval on every important step.</span><a class="btn" href="index.html">Try Sky</a></div>
+</main>
+</body></html>
